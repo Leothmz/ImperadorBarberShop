@@ -20,10 +20,10 @@ const inter = Inter({
 
 // Ícones vêm de src/app/icon.png e src/app/apple-icon.png (convenção de arquivo do Next)
 export const metadata: Metadata = {
-  title: 'O Imperador Barber Shop',
-  description: 'Agende seu corte com os melhores barbeiros da cidade.',
+  title: 'Barbearia Phelipe do Corte',
+  description: 'Agende seu corte com o Phelipe, direto pelo site.',
   // Nome curto no ícone da tela de início; o title completo corta no iOS
-  appleWebApp: { title: 'OImperador' },
+  appleWebApp: { title: 'Phelipe do Corte' },
 }
 
 export default function RootLayout({

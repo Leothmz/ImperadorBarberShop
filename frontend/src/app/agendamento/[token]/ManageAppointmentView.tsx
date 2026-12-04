@@ -66,7 +66,7 @@ export function ManageAppointmentView({ token, isNew = false }: ManageAppointmen
 
   async function handleShare() {
     if (!manageUrl) return
-    const text = 'Meu agendamento na O Imperador Barber Shop'
+    const text = 'Meu agendamento na Barbearia Phelipe do Corte'
 
     if (typeof navigator !== 'undefined' && navigator.share) {
       try {

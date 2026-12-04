@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 import { LoginPageContent } from './LoginPageContent'
 
 export const metadata: Metadata = {
-  title: 'Entrar | O Imperador Barber Shop',
+  title: 'Entrar | Barbearia Phelipe do Corte',
 }
 
 export default function LoginPage() {

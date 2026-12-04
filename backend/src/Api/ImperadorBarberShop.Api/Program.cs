@@ -30,9 +30,9 @@ builder.Services.AddSwaggerGen(options =>
 {
     options.SwaggerDoc("v1", new OpenApiInfo
     {
-        Title = "O Imperador Barber Shop API",
+        Title = "Barbearia Phelipe do Corte API",
         Version = "v1",
-        Description = "API para agendamento de serviços na barbearia O Imperador."
+        Description = "API para agendamento de serviços na Barbearia Phelipe do Corte."
     });
     options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
@@ -180,7 +180,7 @@ using (var settingsScope = app.Services.CreateScope())
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
-    app.UseSwaggerUI(c => c.SwaggerEndpoint("/swagger/v1/swagger.json", "O Imperador API v1"));
+    app.UseSwaggerUI(c => c.SwaggerEndpoint("/swagger/v1/swagger.json", "Phelipe do Corte API v1"));
 }
 
 app.UseMiddleware<ExceptionHandlingMiddleware>();

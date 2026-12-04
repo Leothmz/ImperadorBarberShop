@@ -5,7 +5,7 @@
 const STEPS = [
   {
     title: 'Escolha o que quer fazer',
-    body: 'Barbeiro, serviços e horário. A agenda soma a duração do que você escolheu e mostra só os horários que cabem.',
+    body: 'Serviços e horário. A agenda soma a duração do que você escolheu e mostra só os horários que cabem.',
   },
   {
     title: 'Confirme com nome e WhatsApp',

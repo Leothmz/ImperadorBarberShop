@@ -1,4 +1,4 @@
-# O Imperador Barber Shop — Frontend
+# Barbearia Phelipe do Corte — Frontend
 
 ## Tech Stack
 - **Next.js 15** (App Router) + TypeScript
@@ -24,7 +24,7 @@ Fonts: Montserrat (headings), Inter (body)
 ## Route Structure
 ```
 /                         Landing page (public)
-/agendar                  Public 4-step booking wizard (no account needed)
+/agendar                  Public 4-step booking wizard (no account needed). Step 1 auto-skips when exactly one barber is active
 /agendamento/[token]      Public appointment management (cancel / leave a review)
                           `?novo=1` renders it as the post-booking confirmation
 /login                    Barber login

@@ -44,7 +44,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         ].join(' ')}
       >
         <div className="flex flex-col items-center gap-3">
-          <Image src="/logo.png" alt="O Imperador" width={80} height={80} className="h-16 w-16" />
+          <Image src="/logo.png" alt="Barbearia Phelipe do Corte" width={800} height={752} className="h-auto w-24" />
           <span className="font-montserrat text-sm font-semibold uppercase tracking-widest text-brand-gold">
             Administrador
           </span>

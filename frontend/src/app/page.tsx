@@ -28,26 +28,20 @@ export default function LandingPage() {
         <HairRain />
 
         <div className="relative z-10 flex flex-col items-center gap-4 max-w-3xl sm:gap-6">
-          <Image
-            src="/logo.png"
-            alt="O Imperador Barber Shop"
-            width={160}
-            height={160}
-            className="h-28 w-28 sm:mb-2 sm:h-40 sm:w-40"
-            priority
-          />
-
-          {/* clamp e nowrap: no celular o "O" quebrava sozinho numa linha e
-              virava um ponto branco solto acima do nome. */}
-          <h1 className="font-montserrat text-[clamp(2.25rem,11vw,4.5rem)] font-black leading-tight tracking-tight whitespace-nowrap text-brand-white">
-            O <span className="text-brand-gold">IMPERADOR</span>
+          {/* O logo já é o nome escrito: ele é o h1, e o alt carrega o texto. */}
+          <h1>
+            <Image
+              src="/logo.png"
+              alt="Barbearia Phelipe do Corte"
+              width={800}
+              height={752}
+              className="h-auto w-[min(80vw,26rem)]"
+              priority
+            />
           </h1>
-          <p className="font-montserrat text-lg font-light tracking-[0.4em] text-brand-white/60 uppercase -mt-4">
-            BARBER SHOP
-          </p>
 
           <p className="max-w-xl text-lg text-brand-white/60 leading-relaxed">
-            Escolha o barbeiro, os serviços e o horário. Sem criar conta, sem esperar resposta —
+            Escolha os serviços e o horário com o Phelipe. Sem criar conta, sem esperar resposta —
             você recebe um link para acompanhar ou cancelar quando precisar.
           </p>
 

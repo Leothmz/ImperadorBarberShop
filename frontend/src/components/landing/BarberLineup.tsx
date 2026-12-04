@@ -6,9 +6,8 @@ import { useBarbers } from '@/hooks/useBarbers'
 import { StarRatingDisplay } from '@/components/ui/StarRating'
 
 /**
- * Os barbeiros reais da casa, com a nota real de cada um. Sem borda e sem card:
- * é uma fila de pessoas, não uma grade de produtos. Cada nome entra direto no
- * agendamento já com aquele barbeiro escolhido.
+ * O barbeiro da casa (hoje só o Phelipe), com a nota real. Sem borda e sem card.
+ * O nome entra direto no agendamento já com ele escolhido.
  *
  * Quem ainda não tem avaliação aparece dizendo isso — a página não fabrica nota.
  */
@@ -27,12 +26,12 @@ export function BarberLineup() {
           Quem vai te atender
         </h2>
         <p className="mt-3 max-w-prose text-brand-white/60">
-          Escolha o profissional e vá direto para a agenda dele.
+          Toque no nome e vá direto para a agenda dele.
         </p>
 
         {isLoading ? (
-          <div className="mt-10 flex flex-wrap gap-10" aria-label="Carregando barbeiros">
-            {Array.from({ length: 3 }, (_, i) => (
+          <div className="mt-10 flex flex-wrap gap-10" aria-label="Carregando barbeiro">
+            {Array.from({ length: 1 }, (_, i) => (
               <div key={i} className="flex flex-col items-center gap-3">
                 <span className="h-20 w-20 rounded-full bg-brand-white/10" />
                 <span className="h-4 w-24 rounded bg-brand-white/10" />

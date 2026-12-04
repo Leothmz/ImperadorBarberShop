@@ -24,7 +24,7 @@ public class SmtpEmailService : IEmailService
         var body = $"Olá {barberName},\n\n" +
                    $"O cliente {clientName} (WhatsApp {clientPhone}) agendou um atendimento para {scheduledAt:dd/MM/yyyy HH:mm}.\n\n" +
                    "O agendamento já está confirmado automaticamente.\n\n" +
-                   "O Imperador Barber Shop";
+                   "Barbearia Phelipe do Corte";
 
         await SendAsync(barberEmail, subject, body, cancellationToken);
     }

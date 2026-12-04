@@ -1,6 +1,6 @@
-# O Imperador Barber Shop
+# Barbearia Phelipe do Corte
 
-Barbershop scheduling platform. Clients book appointments anonymously (no account); barbers manage their agenda.
+Barbershop scheduling platform for a single barber (Phelipe). Repo/namespaces keep the old `ImperadorBarberShop` name. Clients book appointments anonymously (no account); barbers manage their agenda.
 
 ## Monorepo Structure
 
@@ -292,7 +292,7 @@ cd frontend && npx playwright test
     "Username": "<mailtrap-user>",
     "Password": "<mailtrap-pass>",
     "FromAddress": "noreply@imperadorbarber.com",
-    "FromName": "O Imperador Barber Shop"
+    "FromName": "Barbearia Phelipe do Corte"
   },
   "FrontendUrl": "http://localhost:3000"
 }

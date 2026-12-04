@@ -9,6 +9,6 @@ public class EmailSettings
     public string Username { get; set; } = string.Empty;
     public string Password { get; set; } = string.Empty;
     public string FromAddress { get; set; } = string.Empty;
-    public string FromName { get; set; } = "O Imperador Barber Shop";
+    public string FromName { get; set; } = "Barbearia Phelipe do Corte";
     public bool UseSsl { get; set; } = true;
 }

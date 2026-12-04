@@ -148,6 +148,18 @@ export default function AgendarPage() {
     /* eslint-enable react-hooks/set-state-in-effect */
   }, [pendingBarberId, allBarbers, goToStep])
 
+  // Casa de um barbeiro só: o passo 1 não tem escolha a fazer, então pula.
+  // Com mais de um ativo o picker volta a aparecer sozinho.
+  useEffect(() => {
+    if (!restored || step !== 1 || selectedBarber || pendingBarberId || !allBarbers) return
+    const active = allBarbers.filter((b) => b.isActive)
+    if (active.length !== 1) return
+    /* eslint-disable react-hooks/set-state-in-effect -- depende da lista do servidor. */
+    setSelectedBarber(active[0])
+    goToStep(2)
+    /* eslint-enable react-hooks/set-state-in-effect */
+  }, [restored, step, selectedBarber, pendingBarberId, allBarbers, goToStep])
+
   function toggleService(service: Service) {
     // Trocar serviço muda a duração total, e a duração total decide quais
     // horários cabem: manter o slot antigo enviaria um horário que não serve mais.

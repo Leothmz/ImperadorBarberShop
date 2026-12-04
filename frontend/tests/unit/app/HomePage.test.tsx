@@ -6,7 +6,7 @@ import { Footer } from '@/components/layout/Footer'
 describe('LandingPage', () => {
   it('renders logo', () => {
     render(<LandingPage />)
-    expect(screen.getByAltText('O Imperador Barber Shop')).toBeInTheDocument()
+    expect(screen.getByAltText('Barbearia Phelipe do Corte')).toBeInTheDocument()
   })
 
   it('points every call to action at the booking wizard', () => {

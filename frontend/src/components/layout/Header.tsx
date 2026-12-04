@@ -18,11 +18,11 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-brand-white/10 bg-brand-black/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
         <Link href="/" className="flex flex-col leading-none group">
-          <span className="font-montserrat text-xl font-black tracking-widest text-brand-gold group-hover:text-brand-gold-light transition-colors">
-            O IMPERADOR
-          </span>
           <span className="font-montserrat text-[0.55rem] tracking-[0.35em] text-brand-gold/60 group-hover:text-brand-gold/80 transition-colors">
-            BARBER SHOP
+            BARBEARIA
+          </span>
+          <span className="font-montserrat text-lg font-black tracking-wider text-brand-gold sm:text-xl sm:tracking-widest group-hover:text-brand-gold-light transition-colors">
+            PHELIPE DO CORTE
           </span>
         </Link>
 

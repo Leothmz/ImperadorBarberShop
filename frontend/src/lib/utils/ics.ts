@@ -45,13 +45,13 @@ export function buildAppointmentIcs({
     : `Agendamento com ${barberName}`
 
   const description = manageUrl
-    ? `O Imperador Barber Shop\nGerencie ou cancele: ${manageUrl}`
-    : 'O Imperador Barber Shop'
+    ? `Barbearia Phelipe do Corte\nGerencie ou cancele: ${manageUrl}`
+    : 'Barbearia Phelipe do Corte'
 
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//O Imperador Barber Shop//Agendamento//PT-BR',
+    'PRODID:-//Barbearia Phelipe do Corte//Agendamento//PT-BR',
     'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT',
     `UID:${toIcsLocal(start)}-${Math.random().toString(36).slice(2, 10)}@imperadorbarber`,
